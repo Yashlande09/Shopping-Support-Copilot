@@ -1,0 +1,12 @@
+google-genai
+streamlit
+python-dotenv
+numpy<2
+langchain
+langchain-community
+langchain-text-splitters
+langchain-google-genai
+faiss-cpu
+ragas
+pytest
+langfuse
